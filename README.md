@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Keerthi 👋
 
-<!--
-**2320030030/2320030030** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student | Backend Developer | ML Enthusiast  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Skills
+- Python, Java, SQL
+- Flask, React
+- Data Structures & Algorithms
+- Machine Learning, Backend Systems
+
+---
+
+##  Projects
+
+###  Flask Chat Application
+- Real-time messaging system with FIFO delivery
+- Built using Flask, MySQL, REST APIs
+
+###  Multifactorial Disease Classifier
+- ML model for disease prediction using gene sequences
+- Implemented mutation detection and feature extraction
+
+###  Scalable URL Shortener
+- Designed backend system with low latency
+- Used hashing and caching techniques
+
+---
+
+##  Achievements
+- Solved 300+ DSA problems
+- CGPA: 9.74 / 10
+
+---
+
+##  Contact
+- Email: 2320030030cseh@gmail.com
+- GitHub: https://github.com/2320030030
